@@ -1,0 +1,10 @@
+{
+  "constraint": "layer",
+  "mu": null,
+  "n": 200,
+  "ssim": 0.745746910572052,
+  "ssim_std": 0.05770091712474823,
+  "max_grad_frac": 0.9999728727918352,
+  "max_slew_frac": 0.9995322553397405,
+  "frac_samples_violating": 0.0
+}

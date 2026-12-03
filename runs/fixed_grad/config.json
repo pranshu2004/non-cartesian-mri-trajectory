@@ -1,0 +1,20 @@
+{
+  "train": "data/knee_train.npz",
+  "val": "data/knee_val.npz",
+  "out": "runs/fixed_grad",
+  "steps": 1500,
+  "batch": 32,
+  "lr": 0.03,
+  "init": "radial",
+  "n_shots": 16,
+  "n_knots": 16,
+  "knot_spacing": 4,
+  "mode": "clip",
+  "noise_std": 0.002,
+  "lam": 0.01,
+  "cg_iters": 10,
+  "n_val": 64,
+  "eval_every": 100,
+  "device": "cuda",
+  "seed": 0
+}

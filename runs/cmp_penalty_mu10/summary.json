@@ -1,0 +1,13 @@
+{
+  "constraint": "penalty",
+  "mu": 10.0,
+  "n": 200,
+  "ssim": 0.7375515103340149,
+  "ssim_std": 0.05953560769557953,
+  "max_grad_frac": 1.002089837921804,
+  "max_slew_frac": 1.0007750988007296,
+  "frac_samples_violating": 0.009765625,
+  "ssim_repaired": 0.7375501990318298,
+  "ssim_drop_from_repair": 1.2940167835040484e-06,
+  "repair_shift_mean": 0.00014851900703358178
+}
